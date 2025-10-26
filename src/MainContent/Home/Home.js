@@ -14,13 +14,10 @@ function Home () {
                     {/* Details */}
                     <div className="d-flex flex-column justify-content-center m-3">
                         <h1 className="fw-bold">Kyriakos Lotidis</h1>
-                        <span> I am a final year Ph.D. Candidate in Operations Research at Stanford University.
-                            My expected graduation date is in December of 2025 and I am excited to explore job opportunities in industry or research centers.</span>
-                        <br/>
-                        <span> My advisors are Nicholas Bambos & Jose Blanchet. My research focuses on online learning, game theory, and optimization. 
-                            In summer 2025, I was a quantitative research intern at <a href="https://www.qube-rt.com" target="_blank" rel="noopener noreferrer" style={{marginRight: '0px'}}> Qube Research & Technologies</a>, in London, UK. 
-                            In summer 2024, I was a Ph.D. Machine Learning Engineer intern at <a href="https://www.uber.com/us/en/about/" target="_blank" rel="noopener noreferrer" style={{marginRight: '0px'}}> Uber Technologies Inc.</a>, in San Francisco, USA.
-                            Before coming to Stanford, I completed my undergrad studies at NTUA majoring in computer science and electrical engineering, where I worked with Dimitris Fotakis.
+                        <span> I am a final year Ph.D. candidate in Operations Research at Stanford University, where I am fortunate to be advised by Nicholas Bambos and Jose Blanchet. 
+                            My research lies in the intersection of game theory, online learning and optimization, where I study the convergence and stability properties of learning dynamics in multi-agent environments. 
+                            I also hold a M.Sc. in Statistics from Stanford University. Prior to that, I obtained my undergraduate degree in Electrical and Computer Engineering from National Technical University of Athens in Greece, where I was advised by Dimitris Fotakis. 
+                            During my Ph.D., I interned at <a href="https://www.uber.com/us/en/about/" target="_blank" rel="noopener noreferrer" style={{marginRight: '0px'}}> Uber Technologies Inc.</a>, and <a href="https://www.qube-rt.com" target="_blank" rel="noopener noreferrer" style={{marginRight: '0px'}}> Qube Research & Technologies</a>.                        
                         </span>
                         <div className="row">
                             <div className="col-md mt-5">
