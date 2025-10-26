@@ -1,11 +1,11 @@
 import React from 'react';
-import Navbar from "./Navbar/Navbar";
 import Footer from "./Footer/Footer";
 
 const Layout = ({ children }) => {
     return (
         <>
-            <Navbar />
+            {/*vertical gap before main content*/}
+            <div style={{ marginBottom: "2em" }} />
             <main className="content-wrap">{children}</main>
             <Footer />
         </>

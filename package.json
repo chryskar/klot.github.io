@@ -1,7 +1,7 @@
 {
-  "name": "chris_react",
+  "name": "kyriakos_react",
   "version": "0.1.0",
-  "homepage": "https://chryskar.github.io/",
+  "homepage": "https://klotidis.github.io/",
   "private": true,
   "dependencies": {
     "@babel/plugin-proposal-private-property-in-object": "^7.14.5",
