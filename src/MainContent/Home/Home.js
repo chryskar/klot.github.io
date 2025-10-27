@@ -58,8 +58,8 @@ function Home() {
                     <div className="d-flex flex-column justify-content-center m-3">
                         <h1 className="fw-bold">Kyriakos Lotidis</h1>
                         <span> I am a final year Ph.D. candidate in Operations Research at Stanford University, where I am fortunate to be advised by Nicholas Bambos and Jose Blanchet.
-                            My research lies in the intersection of game theory, online learning and optimization, where I study the convergence and stability properties of learning dynamics in multi-agent environments.
-                            I also hold a M.Sc. in Statistics from Stanford University. Prior to that, I obtained my undergraduate degree in Electrical and Computer Engineering from National Technical University of Athens in Greece, where I was advised by Dimitris Fotakis.
+                            My research lies in the intersection of game theory, online learning and optimization, studying in particular the stability and convergence of learning algorithms and dynamics in multi-agent systems. 
+                            I also hold an M.Sc. in Statistics from Stanford and an undergraduate degree in Electrical and Computer Engineering from the National Technical University of Athens, where I worked with Dimitris Fotakis.
                             During my Ph.D., I interned at <a href="https://www.uber.com/us/en/about/" target="_blank" rel="noopener noreferrer" style={{ marginRight: '0px' }}> Uber Technologies Inc.</a>, and <a href="https://www.qube-rt.com" target="_blank" rel="noopener noreferrer" style={{ marginRight: '0px' }}> Qube Research & Technologies</a>.
                         </span>
 
