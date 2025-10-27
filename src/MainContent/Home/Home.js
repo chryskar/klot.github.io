@@ -1,75 +1,73 @@
 import './Home.css'
-import KyriakosImage from './PXL_20250606_182056824.jpg'
+import KyriakosImage from './IMG_2716.jpg'
 import React, { useState, useEffect } from "react";
 import BibtexParser from "bibtex-parse-js";
+import PdfCV from './klotidis_cv.pdf';  // Provide the correct path to your CV PDF file
+import 'academicons/css/academicons.min.css';
+import '@fortawesome/fontawesome-free/css/all.min.css';
 
-function Home () {
+function Home() {
     return (
         <div>
             <div className="d-flex justify-content-center mx-5">
-                <div className="d-flex flex-column flex-xl-row justify-content-center align-items-center"
-                     style={{maxWidth: '1536px'}}>
-                    {/* Image */}
-                    <img src={KyriakosImage} alt="Kyriakos img" className="main-image m-3"></img>
+                <div className="d-flex flex-column flex-xl-row justify-content-center align-items-start"
+                    style={{ maxWidth: '1536px' }}>
+                    <div className="profile-container" style={{ textAlign: 'center' }}>
+                        <img
+                            src={KyriakosImage}
+                            alt="Kyriakos img"
+                            className="main-image m-3"
+                            style={{ display: 'block', margin: '0 auto' }}
+                        />
+                        {/* Links under the image */}
+                        <div className="social-links" style={{ marginTop: '10px' }}>
+                            <a
+                                href="mailto:klotidis@stanford.edu"
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                style={{ color: 'black', marginInline: '8px' }}
+                            >
+                                <i className="fas fa-envelope huge-icon" style={{ fontSize: '45px' }}></i>
+                            </a>
+
+                            {/* <a
+                                href="https://www.linkedin.com/in/chrys-karakasis"
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                style={{ color: 'black', marginInline: '8px' }}
+                            >
+                                <i className="fab fa-linkedin huge-icon" style={{ fontSize: '45px' }}></i>
+                            </a> */}
+
+                            <a
+                                href="https://scholar.google.com/citations?user=Ls0cipcAAAAJ&hl=en&oi=ao"
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                style={{ color: 'black', marginInline: '8px' }}
+                            >
+                                <i className="fab fa-google-scholar huge-icon" style={{ fontSize: '45px' }}></i>
+                            </a>
+
+                            <a href={PdfCV} aria-label="cv" style={{ color: 'black', marginInline: '8px' }}>
+                                <i className="ai ai-cv-square huge-icon" style={{ fontSize: '45px' }}></i>
+                            </a>
+                        </div>
+                    </div>
+
                     {/* Details */}
                     <div className="d-flex flex-column justify-content-center m-3">
                         <h1 className="fw-bold">Kyriakos Lotidis</h1>
-                        <span> I am a final year Ph.D. candidate in Operations Research at Stanford University, where I am fortunate to be advised by Nicholas Bambos and Jose Blanchet. 
-                            My research lies in the intersection of game theory, online learning and optimization, where I study the convergence and stability properties of learning dynamics in multi-agent environments. 
-                            I also hold a M.Sc. in Statistics from Stanford University. Prior to that, I obtained my undergraduate degree in Electrical and Computer Engineering from National Technical University of Athens in Greece, where I was advised by Dimitris Fotakis. 
-                            During my Ph.D., I interned at <a href="https://www.uber.com/us/en/about/" target="_blank" rel="noopener noreferrer" style={{marginRight: '0px'}}> Uber Technologies Inc.</a>, and <a href="https://www.qube-rt.com" target="_blank" rel="noopener noreferrer" style={{marginRight: '0px'}}> Qube Research & Technologies</a>.                        
+                        <span> I am a final year Ph.D. candidate in Operations Research at Stanford University, where I am fortunate to be advised by Nicholas Bambos and Jose Blanchet.
+                            My research lies in the intersection of game theory, online learning and optimization, where I study the convergence and stability properties of learning dynamics in multi-agent environments.
+                            I also hold a M.Sc. in Statistics from Stanford University. Prior to that, I obtained my undergraduate degree in Electrical and Computer Engineering from National Technical University of Athens in Greece, where I was advised by Dimitris Fotakis.
+                            During my Ph.D., I interned at <a href="https://www.uber.com/us/en/about/" target="_blank" rel="noopener noreferrer" style={{ marginRight: '0px' }}> Uber Technologies Inc.</a>, and <a href="https://www.qube-rt.com" target="_blank" rel="noopener noreferrer" style={{ marginRight: '0px' }}> Qube Research & Technologies</a>.
                         </span>
-                        <div className="row">
-                            <div className="col-md mt-5">
-                                <h3 className="fw-bold">Interests</h3>
-                                <ul className="ul-interests mb-0">
-                                    <li>Online Learning</li>
-                                    <li>Game Theory</li>
-                                    <li>Optimization</li>
-                                </ul>
-                            </div>
-                            <div className="col-md mt-5">
-                                <h3 className="fw-bold">Education</h3>
-                                <ul className="ul-edu fa-ul mb-2">
-                                    <li>
-                                        <i className="fa-li fas fa-graduation-cap"></i>
-                                        <div className="description">
-                                            <p className="course" style={{fontWeight: 500, marginBottom: '0px'}}>
-                                                Ph.D., Operations Research, 2020 - Present
-                                            </p>
-                                            <p className="institution" style={{fontWeight: 300, marginBottom: '2px'}}>
-                                                Stanford University
-                                            </p>
-                                        </div>
-                                    </li>
-                                    <li>
-                                        <i className="fa-li fas fa-graduation-cap"></i>
-                                        <div className="description">
-                                            <p className="course" style={{fontWeight: 500, marginBottom: '0px'}}>
-                                                M.Sc., Statistics, 2024
-                                            </p>
-                                            <p className="institution" style={{fontWeight: 300, marginBottom: '2px'}}>
-                                                Stanford University
-                                            </p></div>
-                                    </li>
-                                    <li>
-                                        <i className="fa-li fas fa-graduation-cap"></i>
-                                        <div className="description">
-                                            <p className="course" style={{fontWeight: 500, marginBottom: '0px'}}>
-                                                B.Sc. & M.Sc., Electrical and Computer Engineering, 2018
-                                            </p>
-                                            <p className="institution" style={{fontWeight: 300, marginBottom: '2px'}}>
-                                                National Technical University of Athens
-                                            </p>
-                                        </div>
-                                    </li>
-                                </ul>
-                            </div>
-                        </div>
+
+                        <Publications />
+
                     </div>
                 </div>
             </div>
-            <Publications />
         </div>
     )
 }
@@ -103,6 +101,8 @@ function Publications() {
     return (
         <div>
             <div className="d-flex flex-column align-items-center mx-5">
+                <div style={{ marginTop: "1em" }} /> {/* Empty line */}
+
                 <h1 className="fw-bold">Publications</h1>
                 <div style={{ marginBottom: "1em" }} /> {/* Empty line */}
 
@@ -114,12 +114,47 @@ function Publications() {
 
                         {citations
                             .map((citation, index) => (
-                                <div key={citation.citationKey}>
-                                    <p> <span dangerouslySetInnerHTML={{ __html: citation.entryTags.author.replace(/Lotidis, Kyriakos/g, '<strong>Lotidis Kyriakos</strong>') }} />, "<a href={citation.entryTags.url} target="_blank" rel="noopener noreferrer" style={{marginRight: '0px'}}><strong>{citation.entryTags.title}</strong></a>", in {citation.entryTags.booktitle}, {citation.entryTags.year}{citation.entryTags.note}. <a href={citation.entryTags.url} target="_blank" rel="noopener noreferrer" style={{marginRight: '0px' }}> {citation.entryTags.doi}</a></p>
-                                    {/*<p>Title: {citation.entryTags.title}</p>*/}
-                                    {/*<p>Year: {citation.entryTags.year}</p>*/}
-                                    {/* Add more fields as needed */}
+                                <div key={citation.citationKey} style={{ marginBottom: '1em', lineHeight: '1.2' }}>
+                                    <p style={{ margin: '0 0 2px 0' }}>
+                                        {`${index + 1} `}.
+                                        "<a
+                                            href={citation.entryTags.url}
+                                            target="_blank"
+                                            rel="noopener noreferrer"
+                                            style={{ marginRight: '0px' }}
+                                        >
+                                            <strong>{citation.entryTags.title}</strong>
+                                        </a>"
+                                        <a
+                                            href={citation.entryTags.url}
+                                            target="_blank"
+                                            rel="noopener noreferrer"
+                                            style={{ marginLeft: '3px' }}
+                                        >
+                                            {citation.entryTags.doi}
+                                        </a>
+                                    </p>
+
+                                    <p
+                                        style={{ margin: '0 0 2px 0' }}
+                                        dangerouslySetInnerHTML={{
+                                            __html: citation.entryTags.author.replace(
+                                                /Kyriakos Lotidis/g,
+                                                '<strong>Kyriakos Lotidis</strong>'
+                                            ),
+                                        }}
+                                    />
+
+                                    <p style={{ margin: '0' }}>
+                                        {citation.entryTags.conference && <strong>{citation.entryTags.conference}</strong>}
+                                        {citation.entryTags.conference && citation.entryTags.booktitle && ', '}
+                                        {citation.entryTags.booktitle && citation.entryTags.booktitle}
+                                        {(citation.entryTags.conference || citation.entryTags.booktitle) && citation.entryTags.year && ', '}
+                                        {citation.entryTags.year && citation.entryTags.year}
+                                        {citation.entryTags.note && <> <strong>{citation.entryTags.note}</strong></>}
+                                    </p>
                                 </div>
+
                             ))}
                     </div>
                     <div style={{ marginBottom: "1em" }} /> {/* Empty line */}
