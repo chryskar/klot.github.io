@@ -5,33 +5,32 @@ import BibtexParser from "bibtex-parse-js";
 import PdfCV from './klotidis_cv.pdf';  // Provide the correct path to your CV PDF file
 import 'academicons/css/academicons.min.css';
 import '@fortawesome/fontawesome-free/css/all.min.css';
-import
 
-    function Home() {
-        return (
-            <div>
-                <div className="d-flex justify-content-center mx-5">
-                    <div className="d-flex flex-column flex-xl-row justify-content-center align-items-start"
-                        style={{ maxWidth: '1536px' }}>
-                        <div className="profile-container" style={{ textAlign: 'center' }}>
-                            <img
-                                src={KyriakosImage}
-                                alt="Kyriakos img"
-                                className="main-image m-3"
-                                style={{ display: 'block', margin: '0 auto' }}
-                            />
-                            {/* Links under the image */}
-                            <div className="social-links" style={{ marginTop: '10px' }}>
-                                <a
-                                    href="mailto:klotidis@stanford.edu"
-                                    target="_blank"
-                                    rel="noopener noreferrer"
-                                    style={{ color: 'black', marginInline: '8px' }}
-                                >
-                                    <i className="fas fa-envelope huge-icon" style={{ fontSize: '45px' }}></i>
-                                </a>
+function Home() {
+    return (
+        <div>
+            <div className="d-flex justify-content-center mx-5">
+                <div className="d-flex flex-column flex-xl-row justify-content-center align-items-start"
+                    style={{ maxWidth: '1536px' }}>
+                    <div className="profile-container" style={{ textAlign: 'center' }}>
+                        <img
+                            src={KyriakosImage}
+                            alt="Kyriakos img"
+                            className="main-image m-3"
+                            style={{ display: 'block', margin: '0 auto' }}
+                        />
+                        {/* Links under the image */}
+                        <div className="social-links" style={{ marginTop: '10px' }}>
+                            <a
+                                href="mailto:klotidis@stanford.edu"
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                style={{ color: 'black', marginInline: '8px' }}
+                            >
+                                <i className="fas fa-envelope huge-icon" style={{ fontSize: '45px' }}></i>
+                            </a>
 
-                                {/* <a
+                            {/* <a
                                 href="https://www.linkedin.com/in/chrys-karakasis"
                                 target="_blank"
                                 rel="noopener noreferrer"
@@ -40,39 +39,39 @@ import
                                 <i className="fab fa-linkedin huge-icon" style={{ fontSize: '45px' }}></i>
                             </a> */}
 
-                                <a
-                                    href="https://scholar.google.com/citations?user=Ls0cipcAAAAJ&hl=en&oi=ao"
-                                    target="_blank"
-                                    rel="noopener noreferrer"
-                                    style={{ color: 'black', marginInline: '8px' }}
-                                >
-                                    <i className="fab fa-google-scholar huge-icon" style={{ fontSize: '45px' }}></i>
-                                </a>
+                            <a
+                                href="https://scholar.google.com/citations?user=Ls0cipcAAAAJ&hl=en&oi=ao"
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                style={{ color: 'black', marginInline: '8px' }}
+                            >
+                                <i className="fab fa-google-scholar huge-icon" style={{ fontSize: '45px' }}></i>
+                            </a>
 
-                                <a href={PdfCV} aria-label="cv" style={{ color: 'black', marginInline: '8px' }}>
-                                    <i className="ai ai-cv-square huge-icon" style={{ fontSize: '45px' }}></i>
-                                </a>
-                            </div>
+                            <a href={PdfCV} aria-label="cv" style={{ color: 'black', marginInline: '8px' }}>
+                                <i className="ai ai-cv-square huge-icon" style={{ fontSize: '45px' }}></i>
+                            </a>
                         </div>
+                    </div>
 
-                        {/* Details */}
-                        <div className="d-flex flex-column justify-content-center m-3">
-                            <h1 className="fw-bold">Kyriakos Lotidis</h1>
-                            <span> I am a final year Ph.D. candidate in Operations Research at Stanford University, where I am fortunate to be advised by Nicholas Bambos and Jose Blanchet.
-                                My research lies in the intersection of game theory, online learning and optimization, studying in particular the stability and convergence of learning algorithms and dynamics in multi-agent systems.
-                                I also hold an M.Sc. in Statistics from Stanford and an undergraduate degree in Electrical and Computer Engineering from the National Technical University of Athens, where I worked with Dimitris Fotakis.
-                                During my Ph.D., I interned at <a href="https://www.uber.com/us/en/about/" target="_blank" rel="noopener noreferrer" style={{ marginRight: '0px' }}> Uber Technologies Inc.</a>, and <a href="https://www.qube-rt.com" target="_blank" rel="noopener noreferrer" style={{ marginRight: '0px' }}> Qube Research & Technologies</a>.
-                            </span>
+                    {/* Details */}
+                    <div className="d-flex flex-column justify-content-center m-3">
+                        <h1 className="fw-bold">Kyriakos Lotidis</h1>
+                        <span> I am a final year Ph.D. candidate in Operations Research at Stanford University, where I am fortunate to be advised by Nicholas Bambos and Jose Blanchet.
+                            My research lies in the intersection of game theory, online learning and optimization, studying in particular the stability and convergence of learning algorithms and dynamics in multi-agent systems.
+                            I also hold an M.Sc. in Statistics from Stanford and an undergraduate degree in Electrical and Computer Engineering from the National Technical University of Athens, where I worked with Dimitris Fotakis.
+                            During my Ph.D., I interned at <a href="https://www.uber.com/us/en/about/" target="_blank" rel="noopener noreferrer" style={{ marginRight: '0px' }}> Uber Technologies Inc.</a>, and <a href="https://www.qube-rt.com" target="_blank" rel="noopener noreferrer" style={{ marginRight: '0px' }}> Qube Research & Technologies</a>.
+                        </span>
 
-                            <div style={{ marginBottom: "3em" }} />
-                            <Publications />
+                        <div style={{ marginBottom: "3em" }} />
+                        <Publications />
 
-                        </div>
                     </div>
                 </div>
             </div>
-        )
-    }
+        </div>
+    )
+}
 
 export default Home;
 
